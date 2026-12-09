@@ -10,6 +10,7 @@ The School Management Database is a relational database designed to manage schoo
 ## Database Technology
 - MySQL 8.0+
 - SQL
+- 
 
 ## Database Tables
 
