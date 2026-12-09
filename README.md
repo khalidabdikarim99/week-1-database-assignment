@@ -79,7 +79,7 @@ school-management-db/
 ```
 
 ## Author
-Zakaria Abdikarim Khalif
+Khalid Abdikarim Khalif
 
 ## License
 This project is developed for educational and academic purposes.
